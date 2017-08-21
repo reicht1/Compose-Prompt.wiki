@@ -4,3 +4,4 @@ Under "data" folder in "Red-DiscordBot"
   * prompts.txt
   * priorityprompts.txt
   * settings.txt
+  * entries.txt
